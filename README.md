@@ -22,6 +22,14 @@
 | `Preparar_entorno.ps1` | Crea el entorno virtual local de Python dentro de la carpeta del proyecto. |
 | `datos/` | Conteos oficiales de referencia, consultas de procedencia y CSV compatibles con el dashboard. |
 
+## Ejecución verificada en Databricks
+
+El notebook se ejecutó completo en Databricks Free Edition mediante el modo `api`. El corte de 2025 reconcilió **917,974 registros HPD** y **774,590 solicitudes 311**. Los conteos del archivo largo coincidieron fila por fila con el corte de referencia. La conexión incluida en el libro Tableau se empaquetó con el CSV exportado de Databricks.
+
+- [Notebook con la ejecución](https://dbc-3d5c32e2-ca83.cloud.databricks.com/editor/notebooks/4376078249084651?o=7474653993485894)
+- [Volumen del proyecto](https://dbc-3d5c32e2-ca83.cloud.databricks.com/explore/data/volumes/workspace/proyecto_final/vivienda_2025?o=7474653993485894), carpeta `nyc_2025/tableau`
+- `Datos_Databricks_2025.zip` contiene los seis CSV exportados y el resultado de la conciliación.
+
 ## Ejecutar en Databricks
 
 1. En Databricks abre **Workspace → Import** e importa el archivo `.ipynb`. Elige cómputo compatible con Unity Catalog.
